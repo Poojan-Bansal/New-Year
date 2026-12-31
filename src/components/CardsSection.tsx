@@ -3,7 +3,7 @@ import textConfig from '../textConfig';
 
 import Img1 from "../imgs/pic1.gif"
 import Img2 from "../imgs/pic2.gif"
-import Img3 from "../imgs/pic3.jpg"
+import Img3 from "../imgs/pic3.gif"
 
 interface Card {
   id: number;
