@@ -25,19 +25,19 @@ const CardsSection: React.FC<CardsSectionProps> = ({ onNext }) => {
       id: 1,
       message: textConfig.cards.cardMessages[0],
       localGif: Img1,
-      gradient: "from-pink-200 to-purple-200"
+      gradient: "bg-white"
     },
     {
       id: 2,
       message: textConfig.cards.cardMessages[1],
       localGif: Img2,
-      gradient: "from-blue-200 to-teal-200"
+      gradient: "bg-white"
     },
     {
       id: 3,
       message: textConfig.cards.cardMessages[2],
       localGif: Img3,
-      gradient: "from-yellow-200 to-orange-200"
+      gradient: "bg-white"
     },
 
   ];
